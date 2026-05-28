@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MUTAB — Mutuelle des Artistes Bamena</title>
+  <meta name="description" content="La MUTAB rassemble les artistes de Bamena pour s'entraider, célébrer la culture et faire rayonner l'excellence artistique. Solidarité, promotion culturelle et transmission.">
+  <meta name="theme-color" content="#1F1B16">
+
+  <!-- Icônes -->
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Partage social (Open Graph / Twitter) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CM">
+  <meta property="og:title" content="MUTAB — Mutuelle des Artistes Bamena">
+  <meta property="og:description" content="Unis pour la culture, le soutien et l'excellence artistique.">
+  <meta property="og:image" content="assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Polices : Fraunces pour les titres, police système pour le texte -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&display=swap">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <!-- ============ EN-TÊTE ============ -->
+  <header class="site-header" id="haut">
+    <div class="container site-header__inner">
+      <a class="brand" href="#haut" aria-label="MUTAB, retour en haut">
+        <img class="brand__mark" src="assets/img/logo-mark.svg" alt="" width="42" height="42" decoding="async">
+        <span class="brand__text">
+          <span class="brand__name">MUTAB</span>
+          <span class="brand__sub">Mutuelle des Artistes Bamena</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+          <span class="nav__toggle-bars" aria-hidden="true"></span>
+          <span class="sr-only">Ouvrir le menu</span>
+        </button>
+        <ul class="nav__list" id="menu-principal">
+          <li><a href="#mission">Mission</a></li>
+          <li><a href="#actions">Actions</a></li>
+          <li><a href="#adhesion">Adhésion</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn btn--primary nav__cta" href="#adhesion">Adhérer</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ============ HÉRO ============ -->
+    <section class="hero" aria-labelledby="hero-titre">
+      <div class="container hero__inner">
+        <div class="hero__content" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Bamena · Région de l'Ouest, Cameroun</p>
+          <h1 id="hero-titre">La solidarité au service des artistes de Bamena.</h1>
+          <p class="hero__lead">La MUTAB rassemble les artistes de Bamena et de la diaspora pour s'entraider,
+            célébrer notre culture et faire rayonner l'excellence artistique.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#adhesion">Devenir membre</a>
+            <a class="btn btn--ghost" href="#actions">Découvrir nos actions</a>
+          </div>
+          <ul class="chips" aria-label="Disciplines représentées">
+            <li>Musique</li>
+            <li>Danse</li>
+            <li>Théâtre</li>
+            <li>Arts plastiques</li>
+            <li>Artisanat</li>
+            <li>Patrimoine</li>
+          </ul>
+        </div>
+
+        <div class="hero__emblem" data-reveal aria-hidden="true">
+          <svg viewBox="0 0 300 300" class="emblem" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="150" cy="150" r="142" fill="#F4EADA"/>
+            <circle cx="150" cy="150" r="142" fill="none" stroke="#1F1B16" stroke-width="2"/>
+            <circle cx="150" cy="150" r="128" fill="none" stroke="#C8911C" stroke-width="2"/>
+            <!-- losanges décoratifs en bas de l'arc -->
+            <g>
+              <path d="M150 268 l8 -8 8 8 -8 8 Z" fill="#C8911C"/>
+              <path d="M124 264 l7 -7 7 7 -7 7 Z" fill="#9A2B22"/>
+              <path d="M176 264 l7 -7 7 7 -7 7 Z" fill="#1E6B3A"/>
+            </g>
+            <!-- masque épuré (sans fond) -->
+            <g transform="translate(55 59) scale(1.9)">
+              <path d="M50 8 C56 18 56 32 50 42 C44 32 44 18 50 8 Z" transform="rotate(-27 50 44)" fill="#9A2B22"/>
+              <path d="M50 8 C56 18 56 32 50 42 C44 32 44 18 50 8 Z" transform="rotate(27 50 44)" fill="#1E6B3A"/>
+              <path d="M50 4 C57 16 57 32 50 44 C43 32 43 16 50 4 Z" fill="#C8911C"/>
+              <path d="M50 9 L50 40" stroke="#F4EADA" stroke-width="1.1" stroke-linecap="round" opacity="0.6"/>
+              <g fill="none" stroke="#1F1B16" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M50 44 L50 78" stroke-width="3"/>
+                <path d="M31 62 Q39 56.6 47 62 Q39 67.4 31 62 Z" stroke-width="2.6"/>
+                <path d="M53 62 Q61 56.6 69 62 Q61 67.4 53 62 Z" stroke-width="2.6"/>
+              </g>
+              <g fill="#1F1B16">
+                <circle cx="39" cy="62" r="2"/><circle cx="61" cy="62" r="2"/>
+                <path d="M42 87 Q50 81.5 58 87 Q50 92.5 42 87 Z"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#mission" aria-label="Faire défiler vers la mission">
+        <span aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <div class="kente" role="presentation"></div>
+
+    <!-- ============ MISSION ============ -->
+    <section class="section" id="mission" aria-labelledby="mission-titre">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow eyebrow--center">Notre mission</p>
+          <h2 id="mission-titre">Une mutuelle gérée par et pour les artistes</h2>
+          <p class="section__lead">Née de la volonté des créateurs de Bamena, la MUTAB tisse un lien de solidarité
+            durable&nbsp;: protéger ses membres, transmettre un héritage culturel vivant et offrir à chaque
+            talent les moyens de s'épanouir.</p>
+        </header>
+
+        <ul class="pillars">
+          <li class="pillar" data-reveal>
+            <span class="pillar__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21s-7-4.5-9.5-9A5 5 0 0 1 12 6a5 5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9Z"/>
+              </svg>
+            </span>
+            <h3>Solidarité &amp; entraide</h3>
+            <p>Une caisse commune et un réseau d'entraide pour soutenir chaque membre dans les épreuves
+              comme dans les réussites.</p>
+          </li>
+          <li class="pillar" data-reveal>
+            <span class="pillar__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>
+              </svg>
+            </span>
+            <h3>Promotion culturelle</h3>
+            <p>Mettre en lumière la richesse de la culture Bamena à travers concerts, festivals,
+              expositions et veillées artistiques.</p>
+          </li>
+          <li class="pillar" data-reveal>
+            <span class="pillar__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2 14.5 8.5 21 9l-5 4.5L17.5 21 12 17l-5.5 4L8 13.5 3 9l6.5-.5Z"/>
+              </svg>
+            </span>
+            <h3>Excellence &amp; transmission</h3>
+            <p>Former, accompagner et transmettre le savoir-faire aux jeunes talents pour pérenniser
+              l'excellence artistique.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ACTIONS ============ -->
+    <section class="section section--alt" id="actions" aria-labelledby="actions-titre">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow eyebrow--center">Ce que nous faisons</p>
+          <h2 id="actions-titre">Nos actions au quotidien</h2>
+          <p class="section__lead">Des engagements concrets, pensés pour la réalité des artistes et de la
+            communauté de Bamena.</p>
+        </header>
+
+        <ul class="cards">
+          <li class="card" data-reveal>
+            <span class="card__num">01</span>
+            <h3>Soutien aux membres</h3>
+            <p>Assistance lors des coups durs — maladie, deuil — et accompagnement des moments heureux
+              de la vie de chaque artiste.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__num">02</span>
+            <h3>Événements culturels</h3>
+            <p>Organisation de concerts, festivals, expositions et rencontres qui font vivre la création
+              locale.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__num">03</span>
+            <h3>Formation &amp; accompagnement</h3>
+            <p>Ateliers, mentorat et orientation pour aider les artistes à professionnaliser leur
+              pratique.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__num">04</span>
+            <h3>Valorisation du patrimoine</h3>
+            <p>Préservation et transmission des traditions, des langues et de la mémoire artistique de
+              Bamena.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__num">05</span>
+            <h3>Réseau &amp; visibilité</h3>
+            <p>Mise en relation, promotion et représentation des membres auprès du public et des
+              partenaires.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__num">06</span>
+            <h3>Caisse de solidarité</h3>
+            <p>Cotisations mutualisées et aides ponctuelles, gérées avec transparence au bénéfice de
+              tous.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="kente" role="presentation"></div>
+
+    <!-- ============ ADHÉSION ============ -->
+    <section class="section" id="adhesion" aria-labelledby="adhesion-titre">
+      <div class="container adhesion">
+        <div class="adhesion__intro" data-reveal>
+          <p class="eyebrow">Rejoindre la MUTAB</p>
+          <h2 id="adhesion-titre">Devenez membre en trois étapes</h2>
+          <p class="section__lead">L'adhésion est ouverte à tous les artistes originaires de Bamena,
+            résidents au pays comme dans la diaspora.</p>
+
+          <ol class="steps">
+            <li class="step">
+              <span class="step__num" aria-hidden="true">1</span>
+              <div>
+                <h3>Prenez contact</h3>
+                <p>Écrivez-nous via WhatsApp ou remplissez le formulaire ci-contre.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step__num" aria-hidden="true">2</span>
+              <div>
+                <h3>Validez votre cotisation</h3>
+                <p>Réglez votre adhésion par Mobile Money (MTN MoMo / Orange Money) ou en espèces.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step__num" aria-hidden="true">3</span>
+              <div>
+                <h3>Rejoignez la communauté</h3>
+                <p>Recevez votre carte de membre et participez pleinement à la vie de la mutuelle.</p>
+              </div>
+            </li>
+          </ol>
+
+          <p class="note">Le montant de l'adhésion vous est communiqué sur simple demande.</p>
+        </div>
+
+        <div class="adhesion__form-wrap" data-reveal>
+          <form class="form" id="form-adhesion" novalidate>
+            <h3 class="form__title">Demande d'adhésion</h3>
+            <p class="form__hint">Votre demande sera transmise par WhatsApp. Aucune donnée n'est stockée
+              sur ce site.</p>
+
+            <div class="field">
+              <label for="f-nom">Nom complet</label>
+              <input id="f-nom" name="nom" type="text" autocomplete="name" required>
+            </div>
+
+            <div class="field">
+              <label for="f-discipline">Discipline artistique</label>
+              <select id="f-discipline" name="discipline" required>
+                <option value="" selected disabled>Choisir…</option>
+                <option>Musique</option>
+                <option>Danse</option>
+                <option>Théâtre</option>
+                <option>Arts plastiques</option>
+                <option>Artisanat</option>
+                <option>Patrimoine</option>
+                <option>Autre</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="f-tel">Téléphone</label>
+              <input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="+237 6 00 00 00 00" required>
+            </div>
+
+            <div class="field">
+              <label for="f-message">Message <span class="field__opt">(facultatif)</span></label>
+              <textarea id="f-message" name="message" rows="3" placeholder="Présentez-vous en quelques mots…"></textarea>
+            </div>
+
+            <button class="btn btn--primary btn--block" type="submit">
+              Envoyer via WhatsApp
+            </button>
+            <p class="form__alt">Ou écrivez directement à
+              <a data-wa-link href="#contact">notre numéro WhatsApp</a>.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--contact" id="contact" aria-labelledby="contact-titre">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow eyebrow--center">Contact</p>
+          <h2 id="contact-titre">Parlons de votre adhésion</h2>
+        </header>
+
+        <ul class="contact-grid">
+          <li class="contact-card" data-reveal>
+            <span class="contact-card__label">WhatsApp</span>
+            <a data-wa-link class="contact-card__value" href="#">+237 6 00 00 00 00</a>
+          </li>
+          <li class="contact-card" data-reveal>
+            <span class="contact-card__label">Téléphone</span>
+            <a class="contact-card__value" href="tel:+237600000000">+237 6 00 00 00 00</a>
+          </li>
+          <li class="contact-card" data-reveal>
+            <span class="contact-card__label">E-mail</span>
+            <a class="contact-card__value" href="mailto:contact@mutab.org">contact@mutab.org</a>
+          </li>
+          <li class="contact-card" data-reveal>
+            <span class="contact-card__label">Localisation</span>
+            <span class="contact-card__value">Bamena, Ndé<br>Région de l'Ouest, Cameroun</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PIED DE PAGE ============ -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <img src="assets/img/logo-mark-light.svg" alt="" width="48" height="48" decoding="async">
+        <div>
+          <p class="site-footer__name">MUTAB</p>
+          <p class="site-footer__tag">Unis pour la culture, le soutien et l'excellence artistique.</p>
+        </div>
+      </div>
+      <nav class="site-footer__nav" aria-label="Pied de page">
+        <a href="#mission">Mission</a>
+        <a href="#actions">Actions</a>
+        <a href="#adhesion">Adhésion</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="container site-footer__bottom">
+      <p>© <span id="annee">2026</span> Mutuelle des Artistes Bamena (MUTAB). Tous droits réservés.</p>
+      <p class="site-footer__made">Fait avec soin au Cameroun.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

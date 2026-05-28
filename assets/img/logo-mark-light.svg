@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="MUTAB - masque africain stylisé (version claire)">
+  <!-- Variante pour FONDS SOMBRES : traits du visage en crème -->
+  <g id="plumes">
+    <path id="plume-rouge" d="M50 8 C56 18 56 32 50 42 C44 32 44 18 50 8 Z" transform="rotate(-27 50 44)" fill="#C0392B"/>
+    <path id="plume-verte" d="M50 8 C56 18 56 32 50 42 C44 32 44 18 50 8 Z" transform="rotate(27 50 44)" fill="#2E9E55"/>
+    <path id="plume-or" d="M50 4 C57 16 57 32 50 44 C43 32 43 16 50 4 Z" fill="#D9A53A"/>
+    <path id="plume-nervure" d="M50 9 L50 40" stroke="#1F1B16" stroke-width="1.1" stroke-linecap="round" opacity="0.4"/>
+  </g>
+
+  <g id="visage" fill="none" stroke="#FBF7EF" stroke-linecap="round" stroke-linejoin="round">
+    <path id="nez" d="M50 44 L50 78" stroke-width="3"/>
+    <path id="oeil-gauche" d="M31 62 Q39 56.6 47 62 Q39 67.4 31 62 Z" stroke-width="2.6"/>
+    <path id="oeil-droit" d="M53 62 Q61 56.6 69 62 Q61 67.4 53 62 Z" stroke-width="2.6"/>
+  </g>
+  <g id="details" fill="#FBF7EF" stroke="none">
+    <circle id="pupille-gauche" cx="39" cy="62" r="2"/>
+    <circle id="pupille-droite" cx="61" cy="62" r="2"/>
+    <path id="bouche" d="M42 87 Q50 81.5 58 87 Q50 92.5 42 87 Z"/>
+  </g>
+</svg>
